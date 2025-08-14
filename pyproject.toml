@@ -1,5 +1,5 @@
 [project]
-name = "web-eval-agent"
+name = "iflow-mcp_web-eval-agent"
 version = "0.1.1"
 description = "Operative AI - WebAgentEval Agent"
 readme = "README.md"
